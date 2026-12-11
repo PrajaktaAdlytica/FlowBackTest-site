@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import React, { useId, useState, useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -1686,6 +1687,7 @@ function About() {
         <p className="sub-eyebrow">Company address</p>
         <address>48, Vinh City, Nghe An Province, 400960, Vietnam</address>
       </section>
+      <Team />
       <Closing />
     </>
   );

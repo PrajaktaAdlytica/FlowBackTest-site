@@ -299,6 +299,7 @@ function Footer({ motion }) {
             "Company",
             [
               ["Our purpose", "/about"],
+              ["Team", "/about#team"],
               ["Contact", "/contact"],
               ["Request a study", "/study"],
               ["Demo sign-in", "/sign-in"],
