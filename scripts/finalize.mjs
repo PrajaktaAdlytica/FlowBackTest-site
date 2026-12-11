@@ -12,6 +12,7 @@ const routes = [
   "pricing",
   "solutions",
   "about",
+  "team",
   "contact",
   "privacy",
   "terms",

@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import React, { useEffect, useState, useRef, lazy, Suspense } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -299,7 +300,7 @@ function Footer({ motion }) {
             "Company",
             [
               ["Our purpose", "/about"],
-              ["Team", "/about#team"],
+              ["Team", "/team/"],
               ["Contact", "/contact"],
               ["Request a study", "/study"],
               ["Demo sign-in", "/sign-in"],
@@ -445,7 +446,9 @@ function App() {
           }
         >
           {path === "/" ? (
-            <Home motion={motion} />
+            <><Home motion={motion} /><Team showPageLink /></>
+          ) : path === "/team" ? (
+            <Team standalone />
           ) : path === "/study" ? (
             <Study />
           ) : demo ? (
